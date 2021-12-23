@@ -1,6 +1,6 @@
 Welcome to the MineKhan wiki!<br><br>
 
-MineKhan is a Minecraft clone for browser use. It was created in the year of 2020 by Willard and id currently in alpha testing.
+MineKhan is a Minecraft clone for browser use. It was created in the year of 2020 by Willard and is currently in alpha testing.
 <br>
 
 MineKhan allows users to play on servers (need to login first using willard.fun) with minimal PC requirements. MineKhan only has a creative mode so far, but Survival Mode is being tested at the moment.
