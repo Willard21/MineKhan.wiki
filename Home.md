@@ -12,5 +12,8 @@ Thumbnail--> <br>![MineKhan thumbnail](https://www.khanacademy.org/computer-prog
 In MineKhan, players can create structures like the one below:-
 ![house](https://storage.googleapis.com/replit/images/1611164243676_0daee8f3e231c88170a839d313c11235.png)
 
-[The version with survival](https://minekhan.thingmaker.repl.co):
-![survival in the jungle](https://data.thingmaker.repl.co/images/e/sij.png)
+<h1>Related links</h1>
+
+[The MineKhan version with survival](https://minekhan.thingmaker.repl.co)<br>
+[The MineKhan website](https://minekhan.tk) (for the survival version)
+<!--![survival in the jungle](https://data.thingmaker.repl.co/images/e/sij.png)-->
