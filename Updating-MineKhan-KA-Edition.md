@@ -1,4 +1,4 @@
-MineKhan KA Edition has had about 1 year without updates and has many inefficiencies when trying to use it in your own projects. However, some things can be patched to improve loading times and performance. This guide will help apply the needed patches to MineKhan KA Edition **(Alpha 0.7.1)**.
+MineKhan KA Edition has had about 1 year without updates and has many inefficiencies when trying to use it in your own projects. However, some things can be patched to improve loading times and performance. This guide will help apply patches to improve and edit MineKhan KA Edition **(Alpha 0.7.1)**.
 
 **_Why Update MineKhan KA Edition?_**
 
