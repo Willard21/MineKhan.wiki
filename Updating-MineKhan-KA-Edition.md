@@ -30,7 +30,7 @@ If you are making your own game based on MineKhan, it is helpful to rebrand your
 
 The base game also suffers in optimization in some areas to possibly micro-optimize tick speed (see [this issue](https://github.com/Willard21/MineKhan/issues/10) ). Thanks to this issue, we can improve speed (I also will be throwing in a few suggestions of my own!)
 
-- Lines containing `var MathGlob` `let Math = MathGlob` could be `const { Math } = self;` and `const { min, max } = Math;` respectively.
+- Lines containing `var MathGlob` `let Math = MathGlob` could be `const { Math } = self;` and `const { min, max } = Math;` respectively. (You also need to find and remove `let min = Math.min;` and `let max = math.max;`.
 
 - Adding `const { random } = Math;` and replacing all `Math.random()` with `random()` could improve performance by minimizing calls to the window scope.
 
