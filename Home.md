@@ -15,5 +15,4 @@ In MineKhan, players can create structures like the one below:-
 <h1>Related links</h1>
 
 [The MineKhan version with survival](https://minekhan.thingmaker.repl.co)<br>
-[The MineKhan website](https://minekhan.tk) (for the survival version)
 <!--![survival in the jungle](https://data.thingmaker.repl.co/images/e/sij.png)-->
