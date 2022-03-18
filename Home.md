@@ -16,3 +16,4 @@ In MineKhan, players can create structures like the one below:-
 
 [The MineKhan version with survival](https://minekhan.thingmaker.repl.co)<br>
 <!--![survival in the jungle](https://data.thingmaker.repl.co/images/e/sij.png)-->
+[The MineKhan website](https://minekhan.repl.co) (for the survival version)
