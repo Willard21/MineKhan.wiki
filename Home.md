@@ -13,7 +13,7 @@ In MineKhan, players can create structures like the one below:-
 ![house](https://storage.googleapis.com/replit/images/1611164243676_0daee8f3e231c88170a839d313c11235.png)
 
 <h1>Related links</h1>
-
-[The MineKhan version with survival](https://minekhan.thingmaker.repl.co)<br>
+[willard.fun for the version this wiki is created for](https://willard.fun)
+[Survival mode fork by ThingMaker](https://minekhan.thingmaker.repl.co)<br>
 <!--![survival in the jungle](https://data.thingmaker.repl.co/images/e/sij.png)-->
-[The MineKhan website](https://minekhan.repl.co) (for the survival version)
+[Thingmaker's website](https://minekhan.repl.co)
